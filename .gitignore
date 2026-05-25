@@ -1,0 +1,27 @@
+# Cache and checkpoint directories
+path_to_cache/
+path_to_cache_adaptive/
+path_to_saving_checkpoints/
+path_to_saving_checkpoints_adaptive/
+
+# Virtual environments
+venv/
+env/
+__pycache__/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+.env

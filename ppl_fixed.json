@@ -1,0 +1,7 @@
+{
+  "model_path": "path_to_saving_checkpoints/checkpoint-1000",
+  "use_adaptive": false,
+  "perplexity": 6.8702674308230085,
+  "num_samples": 100,
+  "max_length": 2048
+}
